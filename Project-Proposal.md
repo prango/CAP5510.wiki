@@ -12,7 +12,7 @@
 
 The classification of different tumor types is of great importance in cancer diagnosis and drug discovery. Cancer classification using gene expression data is known to contain the keys for addressing the fundamental problems relating to cancer diagnosis and drug discovery. This problem can be addressed by utilising various classification algorithms like Support Vector Machines, Decision Trees, Nearest Neighbor Analysis, Neural Networks etc.
 
-In this project, we aim to study and compare the performance of three different algorithms for gene classification. We will implement these algorithms on the gene expression data for a particular cancer and then measure their performance on the basis of their accuracy and running time for classifying the cancer into subtypes.
+In this project, we aim to study and compare the performance of various algorithms for gene classification. We will implement these algorithms on the gene expression data for a particular cancer and then measure their performance on the basis of their accuracy and running time for classifying the cancer into subtypes.
 
 
 **Plan of action**:
