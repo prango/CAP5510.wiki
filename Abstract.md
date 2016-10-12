@@ -1,11 +1,11 @@
-**_Study and comparison of algorithms for cancer classification using gene expression data._**
+# **_Study and comparison of algorithms for cancer classification using gene expression data._**
 
 
 **Team Members**:
 
-* Aditya Hegde
-* Kumar Rohit Malhotra
-* Pranav Goswami
+* Aditya Hegde (5697-1748)
+* Kumar Rohit Malhotra (0211-3121)
+* Pranav Goswami (7560-4313)
 
 
 **Abstract:**
