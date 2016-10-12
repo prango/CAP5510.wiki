@@ -16,7 +16,7 @@ In this project, we aim to study and compare the performance of various algorith
 
 
 **Plan of action**:
-* Study and understand the various classification algorithms by reading relevant papers.
+* Study and understand the various prediction algorithms by reading relevant papers.
 * Retrieve gene expression data from publicly available datasets.
 * Implement algorithms on datasets and compare their performance on the basis of their accuracy and running time.
 
@@ -28,3 +28,4 @@ In this project, we aim to study and compare the performance of various algorith
 **References:**
 * Cancer Classification Using Gene Expression Data [http://hanj.cs.illinois.edu/pdf/is03_cancer.pdf]
 * Comparison of Discrimination Methods for the Classification of Tumors Using Gene Expression Data [http://statistics.berkeley.edu/sites/default/files/tech-reports/576.pdf]
+* Network-based Prediction of Cancer under Genetic Storm [Ahmet Ay, Dihong Gong, Tamer Kahveci]
