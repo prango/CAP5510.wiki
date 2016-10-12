@@ -21,8 +21,9 @@ In this project, we aim to study and compare the performance of three algorithms
 * Implement algorithms on datasets and compare their performance on the basis of their accuracy and running time.
 
 **Workload distribution**:
-* Each project member will have equal contribution in each step of the process. The benchmarking of the algorithms among each other shall be done by discussing with each other. Preparation of the report and other responsibilities will be distributed equally among the team members.
-
+* Extracting and cleaning of datasets will be shared equally.
+* Comparitive analysis and studying of algorithms will be disrtributed among the team members.
+* Other responsibilities and workload including preparation of reports shall be shared.
 
 **References:**
 * Cancer Classification Using Gene Expression Data [http://hanj.cs.illinois.edu/pdf/is03_cancer.pdf]
