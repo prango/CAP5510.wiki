@@ -10,7 +10,7 @@
 
 **Abstract:**
 
-Accurately assessing cancer risk in individuals and determining cancer prognosis in patients are crucial to controlling the suffering and death due to cancer. In particular, gene expression may be used to predict whether a person is suffering from cancer or not. This problem of prediction can be addressed by utilizing various classification algorithms like Support Vector Machines, Decision Trees, Nearest Neighbor Analysis, Neural Networks etc.
+Early discovery of cancer in individuals is an important step in determining the treatment of a patient. As such, gene expression may be used to predict whether a person is suffering from cancer or not. This problem of prediction can be addressed by utilizing various classification algorithms like Support Vector Machines, Decision Trees, K Nearest Neighbor Analysis, Bayesian Networks etc.
 
 In this project, we aim to study and compare the performance of various algorithms for cancer prediction. We will implement these algorithms on the gene expression data obtained from the publicly available datasets, and then measure their performance on the basis of their accuracy and running time for the prediction.
 
@@ -30,9 +30,7 @@ In this project, we aim to study and compare the performance of various algorith
 **References:**
 
 * Network-based Prediction of Cancer under Genetic Storm [Ahmet Ay, Dihong Gong, Tamer Kahveci]
-* http://www.sciencedirect.com/science/article/pii/S2001037014000464
-
-
+* Machine learning applications in cancer prognosis and prediction [Konstantina Kouroua, Themis P. Exarchosa, Konstantinos P. Exarchosa, Michalis V. Karamouzisc, Dimitrios I. Fotiadisa]
 
 
 **Datasets:**
