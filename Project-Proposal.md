@@ -22,7 +22,7 @@ In this project, we aim to study and compare the performance of three algorithms
 
 **Workload distribution**:
 * Extracting and cleaning of datasets will be shared equally.
-* Comparitive analysis and studying of algorithms will be disrtributed among the team members.
+* Comparitive analysis and study of algorithms will be disrtributed among the team members.
 * Other responsibilities and workload including preparation of reports shall be shared.
 
 **References:**
