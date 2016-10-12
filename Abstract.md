@@ -17,14 +17,13 @@ In this project, we aim to study and compare the performance of three algorithms
 
 **Plan of action**:
 * Studying and understanding the algorithms by reading the relevant papers.
-* Get gene expression data and implement the algorithms on that.
+* Get gene expression data from publicly available datasets and implement the algorithms on that.
 * Compare the performance of the algorithms on the basis of their accuracy and running time.
-
 
 **Workload distribution**:
 * Each project member will have equal contribution in each step of the process. The benchmarking of the algorithms among each other shall be done by discussing with each other. Preparation of the report and other responsibilities will be distributed equally among the team members.
 
 
 **References:**
-* http://hanj.cs.illinois.edu/pdf/is03_cancer.pdf
-* 
+* Cancer Classification Using Gene Expression Data [http://hanj.cs.illinois.edu/pdf/is03_cancer.pdf]
+* Comparison of Discrimination Methods for the Classification of Tumors Using Gene Expression Data [http://statistics.berkeley.edu/sites/default/files/tech-reports/576.pdf]
