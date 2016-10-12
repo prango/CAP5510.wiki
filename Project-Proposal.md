@@ -30,6 +30,9 @@ In this project, we aim to study and compare the performance of various algorith
 **References:**
 
 * Network-based Prediction of Cancer under Genetic Storm [Ahmet Ay, Dihong Gong, Tamer Kahveci]
+* http://www.sciencedirect.com/science/article/pii/S2001037014000464
+
+
 
 
 **Datasets:**
